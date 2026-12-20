@@ -256,31 +256,6 @@
     ]
   },
   {
-    "dedupeKey": "job:35326c47-eb61-43bc-8a4d-6dfca017daf9",
-    "companyId": "company_92e9a568311a3a0b5b49d3eb5d8f0748",
-    "company": "Phantom",
-    "companyDomain": "phantom.com",
-    "role": "Junior Brand Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/35326c47-eb61-43bc-8a4d-6dfca017daf9?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A35326c47-eb61-43bc-8a4d-6dfca017daf9",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "entry",
-    "skills": [
-      "Figma"
-    ],
-    "posted": "2026-12-01T22:16:30.141Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$3B valuation",
-      "Series C"
-    ]
-  },
-  {
     "dedupeKey": "job:62848faa-8fca-40a0-9f2b-895056a91c30",
     "companyId": "company_48903a64fb9cfbae281779a45706fb68",
     "company": "Verkada",
@@ -412,26 +387,146 @@
     ]
   },
   {
-    "dedupeKey": "job:b438d8a5-4867-4b7c-872e-68b1383bf420",
-    "companyId": "company_97d552c5beaff5b5e0733ff3e713ad68",
-    "company": "Ironclad",
-    "companyDomain": "ironcladapp.com",
-    "role": "Junior Production Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/b438d8a5-4867-4b7c-872e-68b1383bf420?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ab438d8a5-4867-4b7c-872e-68b1383bf420",
-    "location": "San Francisco, CA",
+    "dedupeKey": "job:9e6678f9-f977-4779-81e6-bb4ecfe05c99",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Junior Database Administrator",
+    "applyUrl": "https://www.landed.jobs/jobs/9e6678f9-f977-4779-81e6-bb4ecfe05c99?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A9e6678f9-f977-4779-81e6-bb4ecfe05c99",
+    "location": "Rockville, MD",
     "locations": [
-      "San Francisco, CA"
+      "Rockville, MD"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "entry",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-17T19:05:26.214Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:e5bf8ef2-e4ef-4e16-affa-e1449bc0a2ab",
+    "companyId": "company_1c981def6d6ed2f1d4b7e4f4f61350c2",
+    "company": "AECOM",
+    "companyDomain": "aecom.com",
+    "role": "Entry-Level Geologist – Hiring Event with AECOM – Coral Gables, FL",
+    "applyUrl": "https://www.landed.jobs/jobs/e5bf8ef2-e4ef-4e16-affa-e1449bc0a2ab?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ae5bf8ef2-e4ef-4e16-affa-e1449bc0a2ab",
+    "location": "Coral Gables, FL",
+    "locations": [
+      "Coral Gables, FL"
     ],
     "remote": "hybrid",
     "region": "us",
-    "family": "design_research",
+    "family": "research_science",
     "level": "entry",
     "skills": [],
-    "posted": "2026-11-20T20:58:32.031Z",
-    "companyTier": "A",
+    "posted": "2026-12-17T14:49:03.763Z",
+    "companyTier": "B",
     "companyBadges": [
-      "YC S15",
-      "$3.2B valuation"
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:69ac3032-c2a9-4921-8172-172ce823500d",
+    "companyId": "company_1c981def6d6ed2f1d4b7e4f4f61350c2",
+    "company": "AECOM",
+    "companyDomain": "aecom.com",
+    "role": "Entry-Level Environmental Scientist – Hiring Event with AECOM – Coral Gables, FL",
+    "applyUrl": "https://www.landed.jobs/jobs/69ac3032-c2a9-4921-8172-172ce823500d?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A69ac3032-c2a9-4921-8172-172ce823500d",
+    "location": "Coral Gables, FL",
+    "locations": [
+      "Coral Gables, FL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-17T14:48:12.277Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:9b04547f-12bc-4e0c-b237-e908e11adca9",
+    "companyId": "company_b91fa61d92ef692fdef4bcf64c9099b3",
+    "company": "Allianz",
+    "companyDomain": "allianz.com",
+    "role": "Junior Product Specialist",
+    "applyUrl": "https://www.landed.jobs/jobs/9b04547f-12bc-4e0c-b237-e908e11adca9?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A9b04547f-12bc-4e0c-b237-e908e11adca9",
+    "location": "Baltimore, MD",
+    "locations": [
+      "Baltimore, MD"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "entry",
+    "skills": [
+      "Product Strategy"
+    ],
+    "posted": "2026-12-17T13:27:49.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:4544310a-d3ef-4e66-a4d1-03928c38fb03",
+    "companyId": "company_d8aebc0a9913f5e085ee3299265b315c",
+    "company": "Adobe",
+    "companyDomain": "adobe.com",
+    "role": "2027 University Graduate - Research Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/4544310a-d3ef-4e66-a4d1-03928c38fb03?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A4544310a-d3ef-4e66-a4d1-03928c38fb03",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "entry",
+    "skills": [
+      "agentic workflows",
+      "Python",
+      "TypeScript",
+      "React",
+      "model deployment"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:f11d9f9d-f75f-489e-9dfb-80e88a191475",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Cybersecurity Analyst, Junior",
+    "applyUrl": "https://www.landed.jobs/jobs/f11d9f9d-f75f-489e-9dfb-80e88a191475?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Af11d9f9d-f75f-489e-9dfb-80e88a191475",
+    "location": "Rome, NY",
+    "locations": [
+      "Rome, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "security",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
     ]
   },
   {
@@ -501,6 +596,31 @@
     "companyTier": "B",
     "companyBadges": [
       "$74.2B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:b581493d-c858-4a99-855d-b0db0e4fa06e",
+    "companyId": "company_7e0372b254ef39b2dd87db282918a40a",
+    "company": "Symbotic",
+    "companyDomain": "symbotic.com",
+    "role": "New Grad- Software Engineer, Integrated Testing",
+    "applyUrl": "https://www.landed.jobs/jobs/b581493d-c858-4a99-855d-b0db0e4fa06e?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ab581493d-c858-4a99-855d-b0db0e4fa06e",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$25B valuation",
       "Public"
     ]
   },
@@ -640,28 +760,6 @@
     ]
   },
   {
-    "dedupeKey": "job:9d9bec46-ccc7-4159-944a-cd5ea9586462",
-    "companyId": "company_1c981def6d6ed2f1d4b7e4f4f61350c2",
-    "company": "AECOM",
-    "companyDomain": "aecom.com",
-    "role": "Entry-Level Environmental Scientist/Geologist",
-    "applyUrl": "https://www.landed.jobs/jobs/9d9bec46-ccc7-4159-944a-cd5ea9586462?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A9d9bec46-ccc7-4159-944a-cd5ea9586462",
-    "location": "Duluth, MN",
-    "locations": [
-      "Duluth, MN"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-14T16:02:52.580Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:2fa2952f-168c-48f7-b1cc-446098d081b5",
     "companyId": "company_d8aebc0a9913f5e085ee3299265b315c",
     "company": "Adobe",
@@ -695,28 +793,6 @@
     ]
   },
   {
-    "dedupeKey": "job:3548c3e4-9115-43b6-957c-615877a84242",
-    "companyId": "company_1c981def6d6ed2f1d4b7e4f4f61350c2",
-    "company": "AECOM",
-    "companyDomain": "aecom.com",
-    "role": "Entry Level Environmental Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/3548c3e4-9115-43b6-957c-615877a84242?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A3548c3e4-9115-43b6-957c-615877a84242",
-    "location": "Saint Louis, MI",
-    "locations": [
-      "Saint Louis, MI"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-11T15:35:44.048Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:3f858a19-b930-4ec6-a1b3-bd4c250bd631",
     "companyId": "company_afeaace04b48c29218ee873b4fecc677",
     "company": "Booz Allen Hamilton",
@@ -735,32 +811,6 @@
       "Python",
       "Ruby",
       "penetration testing"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:d9e4752a-02b4-46fb-80cc-6fc59c124c33",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "Data Engineer, Junior",
-    "applyUrl": "https://www.landed.jobs/jobs/d9e4752a-02b4-46fb-80cc-6fc59c124c33?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ad9e4752a-02b4-46fb-80cc-6fc59c124c33",
-    "location": "Arlington, VA",
-    "locations": [
-      "Arlington, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "entry",
-    "skills": [
-      "Python",
-      "SQL",
-      "RAG"
     ],
     "posted": "2026-12-11T00:00:00.000Z",
     "companyTier": "B",
@@ -896,54 +946,6 @@
     ]
   },
   {
-    "dedupeKey": "job:69febb79-8c4c-44af-a540-2035290ed29d",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Entry Level Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/69febb79-8c4c-44af-a540-2035290ed29d?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A69febb79-8c4c-44af-a540-2035290ed29d",
-    "location": "Hudson, NH +2",
-    "locations": [
-      "Hudson, NH",
-      "Nashua, NH",
-      "Merrimack, NH"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Operating Systems (e.g. Windows and/or UNIX/Linux)"
-    ],
-    "posted": "2026-12-09T10:04:01.238Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:10f1e6cf-4043-4767-aeae-9e6eb6b84854",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "Cybersecurity Analyst, Junior",
-    "applyUrl": "https://www.landed.jobs/jobs/10f1e6cf-4043-4767-aeae-9e6eb6b84854?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A10f1e6cf-4043-4767-aeae-9e6eb6b84854",
-    "location": "Rome, NY",
-    "locations": [
-      "Rome, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "security",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:76eba2ba-9d85-49fc-9e4d-6ff18ce23089",
     "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
     "company": "Cisco",
@@ -960,28 +962,6 @@
     "level": "senior",
     "skills": [],
     "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:d0179c00-0450-4a22-9582-a800888a7b66",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Campus Associate Mapping Specialist - CAS Phoenix",
-    "applyUrl": "https://www.landed.jobs/jobs/d0179c00-0450-4a22-9582-a800888a7b66?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ad0179c00-0450-4a22-9582-a800888a7b66",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-08T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
       "Public"
@@ -1011,29 +991,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$99.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:a589d4c9-020c-4a1b-8552-8098ee6818c4",
-    "companyId": "company_9a07434be71a9928b313a764639073c9",
-    "company": "Hewlett Packard Enterprise",
-    "companyDomain": "hpe.com",
-    "role": "Cloud Engineer Graduate",
-    "applyUrl": "https://www.landed.jobs/jobs/a589d4c9-020c-4a1b-8552-8098ee6818c4?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aa589d4c9-020c-4a1b-8552-8098ee6818c4",
-    "location": "Sunnyvale, CA",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-07T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$74.2B valuation",
       "Public"
     ]
   },
@@ -1116,12 +1073,12 @@
     ]
   },
   {
-    "dedupeKey": "job:c8507c81-792d-44d8-8f9e-132a61350411",
+    "dedupeKey": "job:577ed5a8-f55c-47c2-9680-a3f5a1cfd949",
     "companyId": "company_afeaace04b48c29218ee873b4fecc677",
     "company": "Booz Allen Hamilton",
     "companyDomain": "boozallen.com",
-    "role": "Cybersecurity Test Engineer, Junior",
-    "applyUrl": "https://www.landed.jobs/jobs/c8507c81-792d-44d8-8f9e-132a61350411?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ac8507c81-792d-44d8-8f9e-132a61350411",
+    "role": "Cybersecurity Analyst, Junior",
+    "applyUrl": "https://www.landed.jobs/jobs/577ed5a8-f55c-47c2-9680-a3f5a1cfd949?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A577ed5a8-f55c-47c2-9680-a3f5a1cfd949",
     "location": "Rome, NY",
     "locations": [
       "Rome, NY"
@@ -1130,12 +1087,8 @@
     "region": "us",
     "family": "security",
     "level": "entry",
-    "skills": [
-      "Python",
-      "Ruby",
-      "penetration testing"
-    ],
-    "posted": "2026-12-04T00:00:00.000Z",
+    "skills": [],
+    "posted": "2026-12-03T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
       "Public"
@@ -1165,54 +1118,60 @@
     ]
   },
   {
-    "dedupeKey": "job:62059f62-350a-4edb-8da6-41b8f770432c",
-    "companyId": "company_d8aebc0a9913f5e085ee3299265b315c",
-    "company": "Adobe",
-    "companyDomain": "adobe.com",
-    "role": "2027 University Graduate - Research Scientist/Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/62059f62-350a-4edb-8da6-41b8f770432c?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A62059f62-350a-4edb-8da6-41b8f770432c",
-    "location": "San Francisco, CA",
+    "dedupeKey": "job:48ff48e3-8485-425f-9319-9827b3996b5f",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Data Scientist, Junior",
+    "applyUrl": "https://www.landed.jobs/jobs/48ff48e3-8485-425f-9319-9827b3996b5f?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A48ff48e3-8485-425f-9319-9827b3996b5f",
+    "location": "Stafford, VA",
     "locations": [
-      "San Francisco, CA"
+      "Stafford, VA"
     ],
-    "remote": "",
+    "remote": "hybrid",
     "region": "us",
-    "family": "research_science",
+    "family": "data_science_analytics",
     "level": "entry",
-    "skills": [],
-    "posted": "2026-12-02T00:00:00.000Z",
+    "skills": [
+      "data exploration",
+      "data cleaning",
+      "data analysis",
+      "data visualization",
+      "data mining",
+      "statistical and general-purpose programming languages",
+      "R",
+      "Python",
+      "SQL",
+      "NoSQL",
+      "Palantir Foundry Maven Smart System",
+      "MapReduce"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "$99.5B valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:dc650e19-7304-401d-805b-9c3a00a7975d",
-    "companyId": "company_68da6a433ea16753ec5d20c4da218ccb",
-    "company": "Sonos",
-    "companyDomain": "sonos.com",
-    "role": "Junior Software Development Engineer, Web",
-    "applyUrl": "https://www.landed.jobs/jobs/dc650e19-7304-401d-805b-9c3a00a7975d?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Adc650e19-7304-401d-805b-9c3a00a7975d",
-    "location": "Boston, MA",
+    "dedupeKey": "job:ad074b97-e1c0-4474-a4e5-aa11c8d8c856",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Product Manager, Campus Switching Management & AgenticOps",
+    "applyUrl": "https://www.landed.jobs/jobs/ad074b97-e1c0-4474-a4e5-aa11c8d8c856?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aad074b97-e1c0-4474-a4e5-aa11c8d8c856",
+    "location": "Milpitas, CA · San Francisco, CA",
     "locations": [
-      "Boston, MA"
+      "Milpitas, CA",
+      "San Francisco, CA"
     ],
     "remote": "hybrid",
     "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Vue",
-      "Angular",
-      "TypeScript"
-    ],
-    "posted": "2026-11-25T00:00:00.000Z",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-30T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "$1.8B valuation",
       "Public"
     ]
   },
@@ -1276,132 +1235,245 @@
     ]
   },
   {
-    "dedupeKey": "job:68376894-613d-41f9-9866-ba1555a9f5a6",
-    "companyId": "company_dad89edc13a5d431879b8f6b131f6718",
-    "company": "Formlabs",
-    "companyDomain": "formlabs.com",
-    "role": "Embedded Software Engineer - Entry Level",
-    "applyUrl": "https://www.landed.jobs/jobs/68376894-613d-41f9-9866-ba1555a9f5a6?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A68376894-613d-41f9-9866-ba1555a9f5a6",
-    "location": "Boston, MA · Somerville, MA",
+    "dedupeKey": "job:96c68f2e-0683-4bd0-8b23-e1cebac8b88b",
+    "companyId": "company_48b50bc01291f6edb2e368c53fec1030",
+    "company": "5WPR",
+    "companyDomain": "5wpr.com",
+    "role": "Junior Graphic Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/96c68f2e-0683-4bd0-8b23-e1cebac8b88b?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A96c68f2e-0683-4bd0-8b23-e1cebac8b88b",
+    "location": "Tampa, FL · Miami, FL",
     "locations": [
-      "Boston, MA",
-      "Somerville, MA"
+      "Tampa, FL",
+      "Miami, FL"
     ],
     "remote": "",
     "region": "us",
-    "family": "software_engineering",
+    "family": "design_research",
     "level": "entry",
-    "skills": [],
-    "posted": "2026-11-19T14:37:24.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2B valuation",
-      "Series E"
-    ]
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-18T14:29:39.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:77d2f4f6-16bc-49ab-80ca-f7ae43eb09da",
-    "companyId": "company_da51505795a3f650af3f7423264a3526",
-    "company": "Motorola Solutions",
-    "companyDomain": "motorolasolutions.com",
-    "role": "RF Engineer - Entry Level",
-    "applyUrl": "https://www.landed.jobs/jobs/77d2f4f6-16bc-49ab-80ca-f7ae43eb09da?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A77d2f4f6-16bc-49ab-80ca-f7ae43eb09da",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:040a09b6-6d30-45b5-bb68-6fda7a452fc1",
+    "companyId": "company_67554332d5c27e465556bd0ca985b325",
+    "company": "Canonical",
+    "companyDomain": "canonical.com",
+    "role": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
+    "applyUrl": "https://www.landed.jobs/jobs/040a09b6-6d30-45b5-bb68-6fda7a452fc1?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A040a09b6-6d30-45b5-bb68-6fda7a452fc1",
+    "location": "🌐 Remote (Worldwide)",
     "locations": [
-      "Chicago, IL"
+      "Home based - Worldwide",
+      "Home Based - Worldwide"
     ],
     "remote": "remote",
     "region": "remote",
-    "family": "developer_relations_solutions",
+    "family": "software_engineering",
     "level": "entry",
-    "skills": [],
-    "posted": "2026-11-19T00:00:00.000Z",
-    "companyTier": "B",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Golang",
+      "Rust",
+      "C++",
+      "Kubernetes",
+      "containers"
+    ],
+    "posted": "2026-12-18T13:07:35.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "Public"
+      "TrueUp Remote 200"
     ]
   },
   {
-    "dedupeKey": "job:acd5f985-7bb3-4b31-b64b-d07b0c5bfa7d",
-    "companyId": "company_9a07434be71a9928b313a764639073c9",
-    "company": "Hewlett Packard Enterprise",
-    "companyDomain": "hpe.com",
-    "role": "Systems / Software Engineer I Graduate",
-    "applyUrl": "https://www.landed.jobs/jobs/acd5f985-7bb3-4b31-b64b-d07b0c5bfa7d?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aacd5f985-7bb3-4b31-b64b-d07b0c5bfa7d",
-    "location": "Sunnyvale, CA",
+    "dedupeKey": "job:c52ac13c-7ae8-4a10-805e-ea23ce1d8502",
+    "companyId": "company_a3a52f19b03c26e68e03090f49b6d9e5",
+    "company": "Embedding VC",
+    "companyDomain": "embedding.vc",
+    "role": "Product UI/UX Designer - Junior Level",
+    "applyUrl": "https://www.landed.jobs/jobs/c52ac13c-7ae8-4a10-805e-ea23ce1d8502?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ac52ac13c-7ae8-4a10-805e-ea23ce1d8502",
+    "location": "San Francisco, CA",
     "locations": [
-      "Sunnyvale, CA"
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "entry",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-18T04:39:40.976Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:a4eab43d-286a-4521-a6cd-69e5b5ec0aab",
+    "companyId": "company_d6080de087aaf22d5681cd76a862410b",
+    "company": "VetsEZ",
+    "companyDomain": "vetsez.com",
+    "role": "Junior ICAM Engineer (Remote Opportunity)",
+    "applyUrl": "https://www.landed.jobs/jobs/a4eab43d-286a-4521-a6cd-69e5b5ec0aab?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aa4eab43d-286a-4521-a6cd-69e5b5ec0aab",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Charleston, SC"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "security",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-18T00:21:06.122Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0aa28f73-db56-462a-b5f5-d27ca7824384",
+    "companyId": "company_9eb403d55d3f9320a3cae818f32b079c",
+    "company": "Assetmark",
+    "companyDomain": "assetmark.com",
+    "role": "Junior Calculations Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/0aa28f73-db56-462a-b5f5-d27ca7824384?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A0aa28f73-db56-462a-b5f5-d27ca7824384",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
     ],
     "remote": "",
     "region": "us",
     "family": "software_engineering",
     "level": "entry",
-    "skills": [],
-    "posted": "2026-11-19T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$74.2B valuation",
-      "Public"
-    ]
+    "skills": [
+      "Java",
+      "SQL",
+      "MySQL"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:ad92760e-5f32-49ea-9cc1-88665a700fad",
-    "companyId": "company_84c33598585ab300e104a6fe98165004",
-    "company": "GlobalFoundries",
-    "companyDomain": "gf.com",
-    "role": "AI/ML Device Modeling Engineer (2027 New College Graduate)",
-    "applyUrl": "https://www.landed.jobs/jobs/ad92760e-5f32-49ea-9cc1-88665a700fad?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aad92760e-5f32-49ea-9cc1-88665a700fad",
-    "location": "Austin, TX · Illinois, IL",
+    "dedupeKey": "job:d29cd3e9-c024-419c-b27f-21d6211348e5",
+    "companyId": "company_2422ecb78f0f31562cfa089f177ab872",
+    "company": "Wagepoint",
+    "companyDomain": "wagepoint.com",
+    "role": "Junior Graphic Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/d29cd3e9-c024-419c-b27f-21d6211348e5?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ad29cd3e9-c024-419c-b27f-21d6211348e5",
+    "location": "🌐 Remote (Canada)",
     "locations": [
-      "Austin, TX",
-      "Illinois, IL"
+      "Calgary, Canada"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-17T22:11:23.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e3e1b401-352d-4eba-93dc-41143e010675",
+    "companyId": "company_d5bbfd9ef940a56283addfadeccd6357",
+    "company": "Goaly",
+    "companyDomain": "goaly.ai",
+    "role": "AI Infra Engineer -- Early Career",
+    "applyUrl": "https://www.landed.jobs/jobs/e3e1b401-352d-4eba-93dc-41143e010675?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ae3e1b401-352d-4eba-93dc-41143e010675",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
     ],
     "remote": "",
     "region": "us",
     "family": "ai_machine_learning",
     "level": "entry",
     "skills": [
-      "Python",
-      "NumPy",
-      "pandas",
-      "SciPy",
-      "scikit-learn",
-      "PyTorch",
-      "TensorFlow",
-      "JAX",
-      "Git",
-      "MLflow",
-      "Weights & Biases",
-      "Linux"
+      "Triton",
+      "Kubernetes",
+      "observability"
     ],
-    "posted": "2026-11-19T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$27.4B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-17T20:55:18.430Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:ea7dfbfa-1fc5-4801-87ac-d24137c4307c",
-    "companyId": "company_da51505795a3f650af3f7423264a3526",
-    "company": "Motorola Solutions",
-    "companyDomain": "motorolasolutions.com",
-    "role": "RF Engineer - Entry Level",
-    "applyUrl": "https://www.landed.jobs/jobs/ea7dfbfa-1fc5-4801-87ac-d24137c4307c?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aea7dfbfa-1fc5-4801-87ac-d24137c4307c",
+    "dedupeKey": "job:12608dcc-8452-43ad-85ab-a53de4d536b7",
+    "companyId": "company_0ddd57523d9ea3b7f61725129fa26a8f",
+    "company": "EXL",
+    "companyDomain": "exlservice.com",
+    "role": "Junior Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/12608dcc-8452-43ad-85ab-a53de4d536b7?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A12608dcc-8452-43ad-85ab-a53de4d536b7",
     "location": "🌐 Remote (US)",
     "locations": [
-      "Chicago, IL"
+      "US"
     ],
     "remote": "remote",
     "region": "remote",
-    "family": "developer_relations_solutions",
+    "family": "software_engineering",
     "level": "entry",
-    "skills": [],
-    "posted": "2026-11-19T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
+    "skills": [
+      "C#",
+      "JavaScript",
+      "SQL"
+    ],
+    "posted": "2026-12-17T18:55:26.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:27c7a4b4-ecb1-4261-ba23-77c47c268946",
+    "companyId": "company_48b50bc01291f6edb2e368c53fec1030",
+    "company": "5WPR",
+    "companyDomain": "5wpr.com",
+    "role": "Junior Graphic Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/27c7a4b4-ecb1-4261-ba23-77c47c268946?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A27c7a4b4-ecb1-4261-ba23-77c47c268946",
+    "location": "Florida, FL · Miami, FL",
+    "locations": [
+      "Florida, FL",
+      "Miami, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "entry",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-17T18:22:43.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:4d864f52-2368-4f46-9b25-efeb938f5ace",
+    "companyId": "company_0f5f812fd11d7dc66a9ad8b3a1118832",
+    "company": "Miratech",
+    "companyDomain": "miratechgroup.com",
+    "role": "Junior DevOps Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/4d864f52-2368-4f46-9b25-efeb938f5ace?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A4d864f52-2368-4f46-9b25-efeb938f5ace",
+    "location": "🌐 Remote (India)",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "Google Cloud",
+      "Terraform",
+      "CI/CD",
+      "Redis",
+      "Kubernetes",
+      "AWS",
+      "Azure",
+      "Python",
+      "Java"
+    ],
+    "posted": "2026-12-17T15:41:45.382Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:ed7a907c-8135-48ce-a48f-4109526fa620",
@@ -1420,6 +1492,102 @@
     "level": "entry",
     "skills": [],
     "posted": "2026-12-17T13:52:51.994Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c452db1c-fdc7-44e1-afcb-3297e17e26cf",
+    "companyId": "company_9be841d8c527f676509f2e2a19e12c81",
+    "company": "Gauntlet",
+    "companyDomain": "gauntlet.network",
+    "role": "Software Engineer (Early Career)",
+    "applyUrl": "https://www.landed.jobs/jobs/c452db1c-fdc7-44e1-afcb-3297e17e26cf?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ac452db1c-fdc7-44e1-afcb-3297e17e26cf",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA",
+      "Los Angeles, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "LLMs",
+      "monitoring and alerting",
+      "TypeScript",
+      "React",
+      "distributed systems",
+      "SQL"
+    ],
+    "posted": "2026-12-17T13:03:16.630Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:004ef545-2fb2-4014-86f2-f085c01a2a5a",
+    "companyId": "company_99cb1cf3e316a8a5f5c0337ad29e576f",
+    "company": "AIR Control Concepts",
+    "companyDomain": "aircontrolconcepts.com",
+    "role": "Jr. Sales Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/004ef545-2fb2-4014-86f2-f085c01a2a5a?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A004ef545-2fb2-4014-86f2-f085c01a2a5a",
+    "location": "Edison, NJ",
+    "locations": [
+      "Edison, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0c581a84-2aa0-4fc7-8c92-67d02985fe5b",
+    "companyId": "company_4c35feb77d9c4b84b542ae0213064921",
+    "company": "CINTEL",
+    "companyDomain": "cintel.fr",
+    "role": "Junior Information System Security Officer (ISSO)",
+    "applyUrl": "https://www.landed.jobs/jobs/0c581a84-2aa0-4fc7-8c92-67d02985fe5b?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A0c581a84-2aa0-4fc7-8c92-67d02985fe5b",
+    "location": "Huntsville, AL",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:650c1fbf-0438-4be7-a5ca-6cb3d2f11623",
+    "companyId": "company_2546fb2953c3c536bd86a2e8eb12664f",
+    "company": "Parsons Corporation",
+    "companyDomain": "parsons.com",
+    "role": "Jr. Cloud Operations Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/650c1fbf-0438-4be7-a5ca-6cb3d2f11623?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A650c1fbf-0438-4be7-a5ca-6cb3d2f11623",
+    "location": "Colorado Springs, CO",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Google Cloud",
+      "Azure"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -1581,6 +1749,46 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:840ce5aa-2718-485c-807d-9738d890b4df",
+    "companyId": "company_0c332dd8007a90dfe2052a63b74a0258",
+    "company": "Pace® Analytical Services",
+    "companyDomain": "pacelabs.com",
+    "role": "Entry-Level Lab Technician 1",
+    "applyUrl": "https://www.landed.jobs/jobs/840ce5aa-2718-485c-807d-9738d890b4df?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A840ce5aa-2718-485c-807d-9738d890b4df",
+    "location": "Huntington Beach, CA",
+    "locations": [
+      "Huntington Beach, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:8d311f2c-b4ed-4b78-8412-d8f1e4bcb208",
+    "companyId": "company_32de9e0ab100825bba5409763aa2f4ca",
+    "company": "Barr Engineering Co.",
+    "companyDomain": "barr.com",
+    "role": "Geologist – Entry Level (Hybrid)",
+    "applyUrl": "https://www.landed.jobs/jobs/8d311f2c-b4ed-4b78-8412-d8f1e4bcb208?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A8d311f2c-b4ed-4b78-8412-d8f1e4bcb208",
+    "location": "Duluth, MN",
+    "locations": [
+      "Duluth, MN"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:96ccfae1-ccb6-4c9d-886f-c139eb869dd3",
     "companyId": "company_20e7e975f3426c1d1db88ea0f5905fed",
     "company": "SDI Presence",
@@ -1720,26 +1928,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:1673e6c4-aee9-450d-ac55-f44972b2fb29",
-    "companyId": "company_f6a76d5896bcf919f0a8a1108452b512",
-    "company": "Peraton",
-    "companyDomain": "peraton.com",
-    "role": "Junior Network Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/1673e6c4-aee9-450d-ac55-f44972b2fb29?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A1673e6c4-aee9-450d-ac55-f44972b2fb29",
-    "location": "US-HI-JBPHH",
-    "locations": [
-      "US-HI-JBPHH"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-15T14:55:28.716Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:70602207-a2be-4948-b280-f40d045df407",
     "companyId": "company_f6a76d5896bcf919f0a8a1108452b512",
     "company": "Peraton",
@@ -1758,53 +1946,6 @@
       "Java"
     ],
     "posted": "2026-12-15T14:55:28.716Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:9f024bc7-aa48-4b8a-a840-1c8b420e6bff",
-    "companyId": "company_f6a76d5896bcf919f0a8a1108452b512",
-    "company": "Peraton",
-    "companyDomain": "peraton.com",
-    "role": "Junior Cloud Administrator",
-    "applyUrl": "https://www.landed.jobs/jobs/9f024bc7-aa48-4b8a-a840-1c8b420e6bff?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A9f024bc7-aa48-4b8a-a840-1c8b420e6bff",
-    "location": "US-HI-JBPHH",
-    "locations": [
-      "US-HI-JBPHH"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-15T14:55:28.716Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:9101cb3f-f0a1-4487-bc5c-98cf7cc3def5",
-    "companyId": "company_0f5f812fd11d7dc66a9ad8b3a1118832",
-    "company": "Miratech",
-    "companyDomain": "miratechgroup.com",
-    "role": "Junior DevOps Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/9101cb3f-f0a1-4487-bc5c-98cf7cc3def5?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A9101cb3f-f0a1-4487-bc5c-98cf7cc3def5",
-    "location": "🌐 Remote (India)",
-    "locations": [
-      "Bengaluru, India"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Terraform",
-      "CI/CD",
-      "AWS",
-      "Azure",
-      "Python",
-      "Java"
-    ],
-    "posted": "2026-12-15T14:27:42.529Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -1955,26 +2096,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:422f59eb-d277-481f-be05-5956643d95fe",
-    "companyId": "company_f4ee421b331f6bbb1be6ff9b0103e078",
-    "company": "Lentech Inc.",
-    "companyDomain": "lentechinc.com",
-    "role": "Junior Power Software Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/422f59eb-d277-481f-be05-5956643d95fe?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A422f59eb-d277-481f-be05-5956643d95fe",
-    "location": "🌐 Remote (US)",
-    "locations": [],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Power BI"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:88ac97eb-37f2-4fd9-9137-de9634767f2d",
     "companyId": "company_0c332dd8007a90dfe2052a63b74a0258",
     "company": "Pace® Analytical Services",
@@ -2080,26 +2201,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:5bebf11f-5014-4b71-8178-9f484ad6ea9d",
-    "companyId": "company_7e7db80c8b94361c724def66b1fa6001",
-    "company": "I2X Technologies",
-    "companyDomain": "i2xisys.com",
-    "role": "Application Security Engineer - Junior",
-    "applyUrl": "https://www.landed.jobs/jobs/5bebf11f-5014-4b71-8178-9f484ad6ea9d?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A5bebf11f-5014-4b71-8178-9f484ad6ea9d",
-    "location": "Ashburn, VA",
-    "locations": [
-      "Ashburn, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-14T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:7aa54312-b9b4-41a8-8629-512bb634a622",
     "companyId": "company_cb9abde27e250074fe4182ae03bbe810",
     "company": "Cayuse Holdings",
@@ -2118,48 +2219,6 @@
       "monitoring and alerting"
     ],
     "posted": "2026-12-14T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:cb8ac4ae-b91c-468d-a278-b9ac0ba45027",
-    "companyId": "company_7e7db80c8b94361c724def66b1fa6001",
-    "company": "I2X Technologies",
-    "companyDomain": "i2xisys.com",
-    "role": "Attack Sensing & Warning Analyst, Junior",
-    "applyUrl": "https://www.landed.jobs/jobs/cb8ac4ae-b91c-468d-a278-b9ac0ba45027?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Acb8ac4ae-b91c-468d-a278-b9ac0ba45027",
-    "location": "Ashburn, VA",
-    "locations": [
-      "Ashburn, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-14T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:493dcada-cc7e-40cc-ae68-29ebad0137d5",
-    "companyId": "company_c48ee67d04d8f02cd1538bfa32aa4316",
-    "company": "Sonaca",
-    "companyDomain": "sonaca.com",
-    "role": "Jr Systems Admin",
-    "applyUrl": "https://www.landed.jobs/jobs/493dcada-cc7e-40cc-ae68-29ebad0137d5?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A493dcada-cc7e-40cc-ae68-29ebad0137d5",
-    "location": "St. Charles, MD",
-    "locations": [
-      "St. Charles, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Azure"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -2231,6 +2290,46 @@
       "Angular"
     ],
     "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0f0997fc-47bb-464e-8cc9-987906187326",
+    "companyId": "company_f6a76d5896bcf919f0a8a1108452b512",
+    "company": "Peraton",
+    "companyDomain": "peraton.com",
+    "role": "Systems Network IT Administrator, Junior position (NASA Ballon Program)",
+    "applyUrl": "https://www.landed.jobs/jobs/0f0997fc-47bb-464e-8cc9-987906187326?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A0f0997fc-47bb-464e-8cc9-987906187326",
+    "location": "Palestinian Territories",
+    "locations": [
+      "Palestinian Territories"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-13T15:52:11.694Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:12d1c4f1-d678-4245-a104-442431ab14c2",
+    "companyId": "company_f6a76d5896bcf919f0a8a1108452b512",
+    "company": "Peraton",
+    "companyDomain": "peraton.com",
+    "role": "Junior Software Engineer (AWS Cloud Services)",
+    "applyUrl": "https://www.landed.jobs/jobs/12d1c4f1-d678-4245-a104-442431ab14c2?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A12d1c4f1-d678-4245-a104-442431ab14c2",
+    "location": "Lanham, MD",
+    "locations": [
+      "Lanham, MD"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-13T15:52:11.694Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -2468,29 +2567,6 @@
     "level": "entry",
     "skills": [],
     "posted": "2026-12-12T19:47:15.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:4ac1db5c-537a-4cd0-b996-c1e553c51325",
-    "companyId": "company_ac0a2384a5391a0bbeaffb41dc373406",
-    "company": "Leapfrog Brands",
-    "companyDomain": "leapfrogbrands.com",
-    "role": "Junior Sales Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/4ac1db5c-537a-4cd0-b996-c1e553c51325?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A4ac1db5c-537a-4cd0-b996-c1e553c51325",
-    "location": "Chicago, IL",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "entry",
-    "skills": [
-      "Tableau",
-      "Power BI"
-    ],
-    "posted": "2026-12-12T08:30:21.967Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -3055,46 +3131,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:427ddff6-7bc6-424f-997c-e81354215f28",
-    "companyId": "company_2f76417fec26344cbc5c17823f0cb1c4",
-    "company": "Simon & Schuster",
-    "companyDomain": "simonandschuster.com",
-    "role": "Jr Designer, TEMP to PERM",
-    "applyUrl": "https://www.landed.jobs/jobs/427ddff6-7bc6-424f-997c-e81354215f28?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A427ddff6-7bc6-424f-997c-e81354215f28",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-10T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f51db146-f7c3-4926-97e4-a5a2b4be8e1b",
-    "companyId": "company_14da29a62198bbe6845422615efb073a",
-    "company": "Fred Hutchinson Cancer Center Job Listings at Fred Hutchinson Cancer Center",
-    "companyDomain": "fredhutch.org",
-    "role": "Graduate Research Assistant",
-    "applyUrl": "https://www.landed.jobs/jobs/f51db146-f7c3-4926-97e4-a5a2b4be8e1b?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Af51db146-f7c3-4926-97e4-a5a2b4be8e1b",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-10T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:d7450928-9f51-4cee-b78b-3e408f69a602",
     "companyId": "company_6e773a8fd6993a87a8b3288eb79444a6",
     "company": "UX Woman",
@@ -3135,6 +3171,26 @@
       "go"
     ],
     "posted": "2026-12-10T00:47:25.923Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:84d75878-00f0-4a6f-9013-7043a22f0f5a",
+    "companyId": "company_505b82ef7a638cc793c403fc1d4e836d",
+    "company": "Red Alpha",
+    "companyDomain": "red-alpha.com",
+    "role": "Junior Linux Systems Administrator (TS/SCI with Polygraph required)",
+    "applyUrl": "https://www.landed.jobs/jobs/84d75878-00f0-4a6f-9013-7043a22f0f5a?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A84d75878-00f0-4a6f-9013-7043a22f0f5a",
+    "location": "Laurel, MD",
+    "locations": [
+      "Laurel, MD"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-10T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -3320,29 +3376,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:bd1c7e5e-27dc-4e79-a0a9-85223fc8c09c",
-    "companyId": "company_78cec02a744880b25e29e95a663329fc",
-    "company": "Beyond New Horizons",
-    "companyDomain": "bnh-jv.com",
-    "role": "Early Career Model-Based Systems Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/bd1c7e5e-27dc-4e79-a0a9-85223fc8c09c?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Abd1c7e5e-27dc-4e79-a0a9-85223fc8c09c",
-    "location": "Arnold AFB, TN, US",
-    "locations": [
-      "Arnold AFB, TN, US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "C++"
-    ],
-    "posted": "2026-12-09T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:521e3192-2442-4f64-a962-add558791564",
     "companyId": "company_7d06a5601de9d28c174e59c70158d6c3",
     "company": "NewsBreak",
@@ -3395,33 +3428,6 @@
     "companyBadges": [
       "$1B valuation"
     ]
-  },
-  {
-    "dedupeKey": "job:65e9d182-2216-4e39-b784-8baaa6782243",
-    "companyId": "company_621c73a73405b77e3f14d148648572a6",
-    "company": "Enbridge",
-    "companyDomain": "enbridge.com",
-    "role": "Junior Java Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/65e9d182-2216-4e39-b784-8baaa6782243?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A65e9d182-2216-4e39-b784-8baaa6782243",
-    "location": "Houston, TX",
-    "locations": [
-      "Houston, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Java",
-      "JavaScript",
-      "SQL",
-      "C#",
-      "Azure",
-      "CI/CD"
-    ],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:801cdc22-c5de-408f-811c-7f444407e91f",
@@ -3566,26 +3572,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:e9fa4920-f96e-49ba-b4c7-8e279671d38b",
-    "companyId": "company_29822a804297a7189b2e41fa16bce692",
-    "company": "Meridian Counseling",
-    "companyDomain": "meridian-counseling.com",
-    "role": "Junior Clinical Data Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/e9fa4920-f96e-49ba-b4c7-8e279671d38b?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ae9fa4920-f96e-49ba-b4c7-8e279671d38b",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "UT"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-08T17:25:09.935Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:2283bc9d-5661-4d16-9cc2-009cbe3bd08e",
     "companyId": "company_319989f75b0b4d3607ba0d81908afe0e",
     "company": "Actionet",
@@ -3700,6 +3686,26 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:eddba068-3a60-4875-92ab-adcf0ab59b43",
+    "companyId": "company_2555be794c0aaa17eb41c64ac061ee5b",
+    "company": "University of Nevada, Reno",
+    "companyDomain": "unr.edu",
+    "role": "Student Worker - Junior Web Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/eddba068-3a60-4875-92ab-adcf0ab59b43?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aeddba068-3a60-4875-92ab-adcf0ab59b43",
+    "location": "Reno, NV",
+    "locations": [
+      "Reno, NV"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-08T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:9295436a-f1ca-47a4-8e07-4f304717c4ce",
     "companyId": "company_f3a4bfe71f9e1d09cfd271c9191c1fcd",
     "company": "SBT Global",
@@ -3787,26 +3793,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:a686d062-e598-400e-8651-3cdb7ccaa021",
-    "companyId": "company_cb9abde27e250074fe4182ae03bbe810",
-    "company": "Cayuse Holdings",
-    "companyDomain": "cayuseholdings.com",
-    "role": "Cyber Incident Response Analyst- Junior",
-    "applyUrl": "https://www.landed.jobs/jobs/a686d062-e598-400e-8651-3cdb7ccaa021?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aa686d062-e598-400e-8651-3cdb7ccaa021",
-    "location": "Washington, D.C., DC",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-07T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:c40ad841-d08c-46b7-98a3-ea532c39fde0",
     "companyId": "company_dd3c423cf6cb5c7417955bb6e0d435cb",
     "company": "ITC Federal, LLC",
@@ -3829,26 +3815,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:0693332b-c051-4036-870e-b25dac074c37",
-    "companyId": "company_2869b2d602fc10a4e5a7d538e869281f",
-    "company": "A+E Global Media",
-    "companyDomain": "aegm.com",
-    "role": "Junior Graphics Designer - Project Based (Temporary)",
-    "applyUrl": "https://www.landed.jobs/jobs/0693332b-c051-4036-870e-b25dac074c37?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A0693332b-c051-4036-870e-b25dac074c37",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-07T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:0bfe5aab-7f4d-471e-82fd-5216c350f868",
     "companyId": "company_0c332dd8007a90dfe2052a63b74a0258",
     "company": "Pace® Analytical Services",
@@ -3863,6 +3829,46 @@
     "region": "us",
     "family": "research_science",
     "level": "entry",
+    "skills": [],
+    "posted": "2026-12-07T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:57d1d4e3-6229-409a-a731-2ddbe97de6be",
+    "companyId": "company_0c332dd8007a90dfe2052a63b74a0258",
+    "company": "Pace® Analytical Services",
+    "companyDomain": "pacelabs.com",
+    "role": "Entry Level Lab Technician 1",
+    "applyUrl": "https://www.landed.jobs/jobs/57d1d4e3-6229-409a-a731-2ddbe97de6be?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A57d1d4e3-6229-409a-a731-2ddbe97de6be",
+    "location": "Mansfield, MA",
+    "locations": [
+      "Mansfield, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-07T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:a635b6b1-1343-4e62-85ae-76d3194d93ab",
+    "companyId": "company_1c4b90ca3245dda0e27285323d447e87",
+    "company": "ProMedica",
+    "companyDomain": "promedica.org",
+    "role": "Medical Laboratory Scientist II – Hemato Pathology – North Campus Lab",
+    "applyUrl": "https://www.landed.jobs/jobs/a635b6b1-1343-4e62-85ae-76d3194d93ab?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aa635b6b1-1343-4e62-85ae-76d3194d93ab",
+    "location": "Toledo",
+    "locations": [
+      "Toledo"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "mid",
     "skills": [],
     "posted": "2026-12-07T00:00:00.000Z",
     "companyTier": "U",
@@ -3959,23 +3965,21 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:5abf1f00-3041-438e-b910-f56987fd6a43",
-    "companyId": "company_7bf8fa2643c1197c749dba966aed0a85",
-    "company": "CACI International",
-    "companyDomain": "caci.com",
-    "role": "Early Career NASA Spacecraft Flight Software Development Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/5abf1f00-3041-438e-b910-f56987fd6a43?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A5abf1f00-3041-438e-b910-f56987fd6a43",
-    "location": "Houston, TX",
+    "dedupeKey": "job:69665f22-2d1f-48c4-b1af-1caa5f70499c",
+    "companyId": "company_0c332dd8007a90dfe2052a63b74a0258",
+    "company": "Pace® Analytical Services",
+    "companyDomain": "pacelabs.com",
+    "role": "Entry Level Physical Properties Technician",
+    "applyUrl": "https://www.landed.jobs/jobs/69665f22-2d1f-48c4-b1af-1caa5f70499c?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A69665f22-2d1f-48c4-b1af-1caa5f70499c",
+    "location": "Maplewood, MN",
     "locations": [
-      "Houston, TX"
+      "Maplewood, MN"
     ],
     "remote": "",
     "region": "us",
-    "family": "software_engineering",
+    "family": "research_science",
     "level": "entry",
-    "skills": [
-      "Python"
-    ],
+    "skills": [],
     "posted": "2026-12-04T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
@@ -4154,6 +4158,26 @@
     "remote": "hybrid",
     "region": "us",
     "family": "security",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:a5cf888e-8d32-4bd5-8a61-49159719cf5f",
+    "companyId": "company_a307344aa68185df8e1eb782c026e4a7",
+    "company": "Voya Financial",
+    "companyDomain": "voya.com",
+    "role": "IM Entry Level Analyst Program: Client Reporting Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/a5cf888e-8d32-4bd5-8a61-49159719cf5f?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aa5cf888e-8d32-4bd5-8a61-49159719cf5f",
+    "location": "Atlanta, GA",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
     "level": "entry",
     "skills": [],
     "posted": "2026-12-02T00:00:00.000Z",
@@ -4399,6 +4423,29 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:c0e81466-2e4d-4500-b702-7d31076ee5ef",
+    "companyId": "company_7bf8fa2643c1197c749dba966aed0a85",
+    "company": "CACI International",
+    "companyDomain": "caci.com",
+    "role": "Junior Systems Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c0e81466-2e4d-4500-b702-7d31076ee5ef?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Ac0e81466-2e4d-4500-b702-7d31076ee5ef",
+    "location": "Sarasota, FL",
+    "locations": [
+      "Sarasota, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "TS",
+      "Kubernetes"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:a8d0cfba-82f3-49f3-8ef5-a644815c266c",
     "companyId": "company_3cd6362abca271ac90ab750ad64eba4e",
     "company": "ZEDEDA",
@@ -4506,28 +4553,6 @@
       "Kubernetes"
     ],
     "posted": "2026-11-30T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:39ad3e8a-e668-47b2-93f0-4977edb05625",
-    "companyId": "company_b5d37f087e4ecc8218cd276535e404b0",
-    "company": "CameraMatics",
-    "companyDomain": "cameramatics.com",
-    "role": "AI Graduate (On-Site)",
-    "applyUrl": "https://www.landed.jobs/jobs/39ad3e8a-e668-47b2-93f0-4977edb05625?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A39ad3e8a-e668-47b2-93f0-4977edb05625",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "entry",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-11-26T11:32:16.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -4640,28 +4665,6 @@
       "C++",
       "Kubernetes",
       "Docker"
-    ],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:95475bc5-3504-46d6-9dfc-6eb210dd787b",
-    "companyId": "company_4fce9651ef058659b348d8940c3a9754",
-    "company": "Gainwell Technologies LLC",
-    "companyDomain": "gainwelltechnologies.com",
-    "role": "Early Career C#/.NET Developer (Healthcare Applications)",
-    "applyUrl": "https://www.landed.jobs/jobs/95475bc5-3504-46d6-9dfc-6eb210dd787b?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A95475bc5-3504-46d6-9dfc-6eb210dd787b",
-    "location": "🌐 Remote (US)",
-    "locations": [],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "C#",
-      "SQL",
-      "Azure"
     ],
     "posted": "2026-11-25T00:00:00.000Z",
     "companyTier": "U",
@@ -5123,29 +5126,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:1d408268-6e34-4b21-9f30-5e2deaf4c974",
-    "companyId": "company_02ffb1da0ebcf052de13ae9dcee9b21a",
-    "company": "AgileEngine",
-    "companyDomain": "agileengine.com",
-    "role": "Junior Java Developer ID101083",
-    "applyUrl": "https://www.landed.jobs/jobs/1d408268-6e34-4b21-9f30-5e2deaf4c974?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A1d408268-6e34-4b21-9f30-5e2deaf4c974",
-    "location": "Texas City, TX",
-    "locations": [
-      "Texas City, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Java",
-      "AWS"
-    ],
-    "posted": "2026-11-20T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:215892c1-7327-44fc-96f1-fe999f939836",
     "companyId": "company_02ffb1da0ebcf052de13ae9dcee9b21a",
     "company": "AgileEngine",
@@ -5238,6 +5218,29 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:5863c5b4-5bef-4f10-8a94-623d061b6361",
+    "companyId": "company_02ffb1da0ebcf052de13ae9dcee9b21a",
+    "company": "AgileEngine",
+    "companyDomain": "agileengine.com",
+    "role": "Junior Java Developer ID101083",
+    "applyUrl": "https://www.landed.jobs/jobs/5863c5b4-5bef-4f10-8a94-623d061b6361?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A5863c5b4-5bef-4f10-8a94-623d061b6361",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "Java",
+      "AWS"
+    ],
+    "posted": "2026-11-20T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:952e25be-732f-4b6c-acee-c9f8c3ac73d1",
     "companyId": "company_f6451942cb8f5d44c168130a01c2e512",
     "company": "Monarch Investment and Management Group",
@@ -5305,31 +5308,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:7b0fe8c9-a1ff-4337-a8f7-4e13a98cd76b",
-    "companyId": "company_d3593b8eb73b0385a6c42082373351df",
-    "company": "Arva Intelligence",
-    "companyDomain": "arva.com",
-    "role": "Junior DevOps Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/7b0fe8c9-a1ff-4337-a8f7-4e13a98cd76b?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A7b0fe8c9-a1ff-4337-a8f7-4e13a98cd76b",
-    "location": "Houston, TX",
-    "locations": [
-      "Houston, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "AWS",
-      "Kubernetes",
-      "CI/CD",
-      "infrastructure as code"
-    ],
-    "posted": "2026-11-19T21:43:49.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:feeace48-fb27-47b8-bc8a-f97286653b49",
     "companyId": "company_eab28ea846927e9dfcd6aff03bbfb705",
     "company": "CS",
@@ -5375,28 +5353,28 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:0df1ba82-57f7-4196-a3f7-4db5a2bb1879",
-    "companyId": "company_d1094c2b68a496062952a09da908dd8e",
-    "company": "SRC, Inc",
-    "companyDomain": "srcinc.com",
-    "role": "Machine Intelligence and Autonomy Engineer (Entry Level)",
-    "applyUrl": "https://www.landed.jobs/jobs/0df1ba82-57f7-4196-a3f7-4db5a2bb1879?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A0df1ba82-57f7-4196-a3f7-4db5a2bb1879",
-    "location": "Syracuse, NY",
+    "dedupeKey": "job:68376894-613d-41f9-9866-ba1555a9f5a6",
+    "companyId": "company_dad89edc13a5d431879b8f6b131f6718",
+    "company": "Formlabs",
+    "companyDomain": "formlabs.com",
+    "role": "Embedded Software Engineer - Entry Level",
+    "applyUrl": "https://www.landed.jobs/jobs/68376894-613d-41f9-9866-ba1555a9f5a6?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A68376894-613d-41f9-9866-ba1555a9f5a6",
+    "location": "Boston, MA · Somerville, MA",
     "locations": [
-      "Syracuse, NY"
+      "Boston, MA",
+      "Somerville, MA"
     ],
     "remote": "",
     "region": "us",
-    "family": "ai_machine_learning",
+    "family": "software_engineering",
     "level": "entry",
-    "skills": [
-      "PyTorch",
-      "TensorFlow",
-      "computer vision"
-    ],
-    "posted": "2026-11-19T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
+    "skills": [],
+    "posted": "2026-11-19T14:37:24.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$2B valuation",
+      "Series E"
+    ]
   },
   {
     "dedupeKey": "job:42434352-13b0-46cb-8ea8-57970f071d13",
@@ -5503,6 +5481,43 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:ad92760e-5f32-49ea-9cc1-88665a700fad",
+    "companyId": "company_84c33598585ab300e104a6fe98165004",
+    "company": "GlobalFoundries",
+    "companyDomain": "gf.com",
+    "role": "AI/ML Device Modeling Engineer (2027 New College Graduate)",
+    "applyUrl": "https://www.landed.jobs/jobs/ad92760e-5f32-49ea-9cc1-88665a700fad?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aad92760e-5f32-49ea-9cc1-88665a700fad",
+    "location": "Austin, TX · Illinois, IL",
+    "locations": [
+      "Austin, TX",
+      "Illinois, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "entry",
+    "skills": [
+      "Python",
+      "NumPy",
+      "pandas",
+      "SciPy",
+      "scikit-learn",
+      "PyTorch",
+      "TensorFlow",
+      "JAX",
+      "Git",
+      "MLflow",
+      "Weights & Biases",
+      "Linux"
+    ],
+    "posted": "2026-11-19T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$27.4B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:e0349fc4-eb22-447e-ae42-d2efc18fe119",
     "companyId": "company_7987b4499a59d0f1a8afebc92cac88d8",
     "company": "Specialized Bicycle Components",
@@ -5530,6 +5545,28 @@
     "posted": "2026-11-19T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:ea7dfbfa-1fc5-4801-87ac-d24137c4307c",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "RF Engineer - Entry Level",
+    "applyUrl": "https://www.landed.jobs/jobs/ea7dfbfa-1fc5-4801-87ac-d24137c4307c?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aea7dfbfa-1fc5-4801-87ac-d24137c4307c",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-11-19T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
   },
   {
     "dedupeKey": "job:eb43448c-faf4-4ad4-92b6-89c1a5be7465",
@@ -5958,37 +5995,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:a33ba84f-28d0-4a8f-b69d-fe66a0b0ab20",
-    "companyId": "company_67554332d5c27e465556bd0ca985b325",
-    "company": "Canonical",
-    "companyDomain": "canonical.com",
-    "role": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
-    "applyUrl": "https://www.landed.jobs/jobs/a33ba84f-28d0-4a8f-b69d-fe66a0b0ab20?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3Aa33ba84f-28d0-4a8f-b69d-fe66a0b0ab20",
-    "location": "🌐 Remote (Worldwide)",
-    "locations": [
-      "Home based - Worldwide",
-      "Home Based - Worldwide"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Python",
-      "JavaScript",
-      "Golang",
-      "Rust",
-      "C++",
-      "Kubernetes",
-      "containers"
-    ],
-    "posted": "2026-11-16T13:39:36.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "TrueUp Remote 200"
-    ]
-  },
-  {
     "dedupeKey": "job:4d5664f3-9a49-4a36-9e47-5e0bdc33e208",
     "companyId": "company_efb76966dc85c98461a443d18c4aa19b",
     "company": "Global Partners",
@@ -6286,33 +6292,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:309b1341-b4c4-4a2c-8a52-1c335be020ba",
-    "companyId": "company_4cc3ee9b0eb78bf003e0046ebdb3c451",
-    "company": "Celonis",
-    "companyDomain": "celonis.com",
-    "role": "Associate Technology Consultant - Galaxy Graduate Program",
-    "applyUrl": "https://www.landed.jobs/jobs/309b1341-b4c4-4a2c-8a52-1c335be020ba?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A309b1341-b4c4-4a2c-8a52-1c335be020ba",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "entry",
-    "skills": [
-      "AI agents",
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-11-12T15:32:43.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$13B valuation",
-      "Series D"
-    ]
-  },
-  {
     "dedupeKey": "job:4d03aee0-a559-4869-bf65-7b3ca689c7c8",
     "companyId": "company_261d58f787d63e363b8f8adf7ee5a138",
     "company": "Pura",
@@ -6333,26 +6312,6 @@
       "AWS"
     ],
     "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:7fd8ebe9-d4e7-4b42-8346-5c50efa9314b",
-    "companyId": "company_73a4f7eb3a48a9fa22481071a4190175",
-    "company": "Cleary Gottlieb Steen & Hamilton",
-    "companyDomain": "clearygottlieb.com",
-    "role": "Junior Legal AI Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/7fd8ebe9-d4e7-4b42-8346-5c50efa9314b?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A7fd8ebe9-d4e7-4b42-8346-5c50efa9314b",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-11-11T05:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -6834,26 +6793,6 @@
     ]
   },
   {
-    "dedupeKey": "job:13ee86ce-7beb-4979-bf50-169be53e3fae",
-    "companyId": "company_e3c74a77eef1614c201039553d46c736",
-    "company": "F. Schumacher & Co.",
-    "companyDomain": "fschumacher.com",
-    "role": "Junior Graphic Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/13ee86ce-7beb-4979-bf50-169be53e3fae?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A13ee86ce-7beb-4979-bf50-169be53e3fae",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-11-05T17:37:35.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:5fb8919e-c61a-454f-858c-bdb647ac2014",
     "companyId": "company_8333eb4073192d57cffad4d658223694",
     "company": "Skydio",
@@ -6897,26 +6836,6 @@
     "level": "mid",
     "skills": [],
     "posted": "2026-11-05T16:07:22.431Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:99a184cd-90a0-4cae-af81-4766455619ed",
-    "companyId": "company_8b31c57ec4aa98eca849b40dc476a836",
-    "company": "PeopleTec",
-    "companyDomain": "peopletec.com",
-    "role": "Junior Missile Defense Systems Analyst – Architecture and Assessment",
-    "applyUrl": "https://www.landed.jobs/jobs/99a184cd-90a0-4cae-af81-4766455619ed?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A99a184cd-90a0-4cae-af81-4766455619ed",
-    "location": "Fort Belvoir, VA",
-    "locations": [
-      "Fort Belvoir, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-11-05T05:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -7016,5 +6935,112 @@
     "posted": "2026-11-04T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2f349657-45c0-4119-b9da-f28f32d60965",
+    "companyId": "company_b7dd10ff9a0a1617d3c8fc79c0361ebc",
+    "company": "Global Alliant",
+    "companyDomain": "globalalliantinc.com",
+    "role": "Junior Network Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/2f349657-45c0-4119-b9da-f28f32d60965?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A2f349657-45c0-4119-b9da-f28f32d60965",
+    "location": "Glen Burnie, MD",
+    "locations": [
+      "Glen Burnie, MD"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-11-04T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:581bdf37-cd47-4995-b0b4-114d716a4c6d",
+    "companyId": "company_d54bb31ab341b23189ea5a01e1a89022",
+    "company": "SambaNova",
+    "companyDomain": "sambanova.ai",
+    "role": "Machine Learning Engineer - New Grad",
+    "applyUrl": "https://www.landed.jobs/jobs/581bdf37-cd47-4995-b0b4-114d716a4c6d?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A581bdf37-cd47-4995-b0b4-114d716a4c6d",
+    "location": "Austin, TX · San Jose, CA",
+    "locations": [
+      "Austin, TX",
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "entry",
+    "skills": [
+      "large language models",
+      "agentic workflows",
+      "fine-tuning",
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "LLM evaluation",
+      "vLLM",
+      "distributed training"
+    ],
+    "posted": "2026-11-03T17:21:30.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$11B valuation",
+      "Series E"
+    ]
+  },
+  {
+    "dedupeKey": "job:5dc6eae1-8ed5-4312-a774-02dc1b1050ed",
+    "companyId": "company_e4b8b677620ecb63535f98ed0dab3522",
+    "company": "City and County of San Francisco",
+    "companyDomain": "sf.gov",
+    "role": "Junior Administrative Analyst (1820) - Multiple Departments Citywide (C00185)",
+    "applyUrl": "https://www.landed.jobs/jobs/5dc6eae1-8ed5-4312-a774-02dc1b1050ed?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A5dc6eae1-8ed5-4312-a774-02dc1b1050ed",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-11-03T00:10:31.207Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:090377b1-e8cb-41f1-8f2f-42ae59462491",
+    "companyId": "company_d4ed29c11d3e1867937f29b4a7b35de5",
+    "company": "RELX",
+    "companyDomain": "relx.com",
+    "role": "Tech Accelerate Graduate Program - Software Engineer I",
+    "applyUrl": "https://www.landed.jobs/jobs/090377b1-e8cb-41f1-8f2f-42ae59462491?utm_source=github&utm_medium=referral&utm_campaign=github-new-grad-and-entry-level-tech-jobs&utm_content=job%3A090377b1-e8cb-41f1-8f2f-42ae59462491",
+    "location": "Alpharetta, GA",
+    "locations": [
+      "Alpharetta, GA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "Java/J2EE",
+      "Python",
+      "JavaScript",
+      "C/C++",
+      "HTML",
+      "XML",
+      "SQL",
+      "Linux",
+      ".Net"
+    ],
+    "posted": "2026-11-03T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$61.5B valuation",
+      "Public"
+    ]
   }
 ]
